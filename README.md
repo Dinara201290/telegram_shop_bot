@@ -5,7 +5,7 @@
 ## Как проверить бота
 
 1. Откройте блокнот Colab по ссылке:  
-   [![Open In Colab]([https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ВАШ_НИК/НАЗВАНИЕ_РЕПО/blob/main/bot_colab.ipynb](https://colab.research.google.com/drive/1mYLB_7tmc-yJQv3JpS5h9fYqLiKBajPA?usp=sharing))
+ https://colab.research.google.com/drive/1mYLB_7tmc-yJQv3JpS5h9fYqLiKBajPA?usp=sharing
 
 2. В Colab выполните две ячейки по очереди (нажмите ▶️):
    - Первая: установка библиотек
