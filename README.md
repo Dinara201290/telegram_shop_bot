@@ -17,7 +17,7 @@
 ## Как проверить бота
 
 1. Откройте блокнот Colab по ссылке:  
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Dinara201290/telegram_shop_bot/blob/main/bot_demo_colab.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Dinara201290/telegram_shop_bot/blob/main/telegram_bot_demo_colab.ipynb)
 2. В Colab выполните две ячейки по очереди (нажмите ▶️):
    - Первая: установка библиотек
    - Вторая: запуск бота
